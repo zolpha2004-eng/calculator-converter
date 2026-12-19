@@ -119,7 +119,7 @@ function handleInput(value) {
 
 keys.forEach(btn => btn.addEventListener("click", () => handleInput(btn.dataset.value)));
 
-// Keyboard support
+
 const keyMap = { Enter: "=", Backspace: "DEL", Escape: "C" };
 document.addEventListener("keydown", e => {
   if (e.target.matches("input, select")) return;
